@@ -12,7 +12,7 @@ Midline is a minimal interface for WoW Forever, made for raiding. Your health, m
 - Healer: party and raid frames right below the center, for 5, 10, 25 and 40 players
 - Damage: the raid sits on the left, the middle stays free
 - Tanks: an enemy list that shows threat
-- Combo points, seals, totem timers and your own buffs next to your spells. Poisons and weapon imbues show up only when missing or about to run out
+- Combo points, seals, totem timers, poisons, weapon imbues and your own buffs next to your spells
 - Action, stance and pet bars, micro menu, bags and the totem call bar appear on mouseover, your keys always work
 - Quests hide in combat, the damage meter shows up in groups
 - More than 400 custom spell icons with tooltips, quest mobs with a green nameplate
@@ -50,7 +50,7 @@ Midline ist eine minimalistische Oberfläche für WoW Forever, gemacht fürs Rai
 - Heiler: Gruppe und Raid direkt unter der Mitte, für 5, 10, 25 und 40 Spieler
 - Schaden: der Raid steht links, die Mitte bleibt frei
 - Tanks: eine Gegnerliste mit Bedrohung
-- Combopunkte, Siegel, Totemzeiten und deine eigenen Buffs neben den Zaubern. Gifte und Waffenverzauberungen erscheinen nur, wenn sie fehlen oder bald ablaufen
+- Combopunkte, Siegel, Totemzeiten, Gifte, Waffenverzauberungen und deine eigenen Buffs neben den Zaubern
 - Aktions-, Haltungs- und Begleiterleiste, Menü, Taschen und die Leiste zum Aufstellen der Totems erscheinen unter der Maus, die Tasten gehen immer
 - Aufträge verschwinden im Kampf, das Schadensfenster kommt in der Gruppe
 - Über 400 eigene Zaubersymbole mit Tooltips, Questgegner mit grüner Namensplakette
